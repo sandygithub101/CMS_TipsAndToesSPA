@@ -1,0 +1,28 @@
+Options +FollowSymLinks
+RewriteEngine on 
+AddType application/x-httpd-php5 .xml  
+
+#RewriteEngine On
+#RewriteBase /
+
+#ip is not your ip. Change ip to see maintenance page
+####RewriteCond %{REMOTE_ADDR} !^122\.160\.5\.38$
+
+#requests made not to maintenance.php ... 
+###RewriteCond %{REQUEST_URI} !^/maintenance.php$
+##RewriteCond %{REQUEST_URI} !^/maintenance\/logo.png$
+
+#rewrite to maintenance.php
+#RewriteRule ^(.*)$ /maintenance.php [L]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?slug=$1 [L,QSA]
+ 
+ 
+#Disable Virtual Directory Listing
+Options All -Indexes
+
+ErrorDocument 404 /404.php 
+ 

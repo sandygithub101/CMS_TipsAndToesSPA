@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f8fd url("../../../assets/images/bg1.png") center top no-repeat;
+  height: 100vh;
+}
+#login .container #login-row #login-column #login-box {
+  margin-top: 50px;
+  max-width: 600px;
+  height: 320px;
+  border: 1px solid #9C9C9C;
+  background-color: #EAEAEA;
+}
+#login .container #login-row #login-column #login-box #login-form {
+  padding: 20px;
+
+}
+#login .container #login-row #login-column #login-box #login-form #register-link {
+  margin-top: -85px;
+ 
+}
+.text-info1 {
+    color:#1111)!important;
+}
+
+.bg-white {
+	background-color:#fff;
+}
+.well{
+	padding: 20px;
+	display:block;
+	overflow:hidden;
+	
+}
+
+.t-margin{
+	margin-top:30px;
+}
+/*space*/
+.spacer5{
+	
+	display:block;
+	width:100%;
+	height:5px;
+	clear:both;
+	
+	}.spacer10{
+	
+	display:block;
+	width:100%;
+	height:10px;
+	clear:both;
+	
+}
+
+.spacer20{
+	display:block;
+	width:100%;
+	height:20px;
+	clear:both;
+}
+.spacer30{
+	display:block;
+	width:100%;
+	height:30px;
+	clear:both;
+}
+.spacer50{
+	
+	display:block;
+	width:100%;
+	height:50px;
+	clear:both;
+	
+}
+.spacer70{
+	
+	display:block;
+	width:100%;
+	height:70px;
+	clear:both;
+	
+}
+.spacer100{
+	
+	display:block;
+	width:100%;
+	height:100px;
+	clear:both;
+	
+}	
+#wrapper #content-wrapper {
+    overflow-x: hidden;
+    width: 100%;
+    padding-top: 1rem;
+    padding-bottom: 80px;
+    background-color:#e5e5e5;
+}
+.page-header{
+	font-size:30px;
+	color:#A3248F;
+	text-align:center;
+	border-bottom:1px dotted #A3248F;
+	margin-bottom:50px;
+	padding:5px;
+}

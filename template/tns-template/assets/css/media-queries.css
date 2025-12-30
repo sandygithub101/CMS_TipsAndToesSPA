@@ -1,0 +1,181 @@
+
+@media only screen and (max-width: 1200px) {
+
+    .main-menu > ul > li > a {   
+        padding: 0 10px!important;
+    }
+
+/* ================= BANNER SLIDER STARTS ======================= */
+
+    h4.slider-title{
+        font-size: 62px!important;
+        line-height: 80px!important;
+    }
+
+    .btn-2{
+        padding: 17px 26px!important;
+    }
+
+    .btn-1_spa_default{
+        padding: 13px 26px!important;
+    }
+    .parallax_wrap{
+        margin-top: 38px!important;
+    }
+
+/* ================= BANNER SLIDER ENDS ======================= */
+
+    /* .card_title {
+        font-size: 24px!important;
+    }
+
+    .card_text {
+        font-size: 14px!important;
+    } */
+
+
+
+}
+
+
+@media only screen and (max-width: 992px) {
+
+    .desktop-header{
+        display: none;
+    }
+
+    .mobile-header {
+        display: block!important;
+      }
+
+    /* ================= BANNER SLIDER STARTS ======================= */
+    
+    h4.slider-title {
+        font-size: 40px !important;
+        line-height: 52px !important;
+    }
+    .parallax_wrap {
+        top: 100px!important;
+    }
+
+    .btn-2 {
+        padding: 12px 10px !important;
+    }
+
+    .btn-1_spa_default {
+        padding: 9px 10px !important;
+    }
+
+    .btn-1_parallax_wrap {
+        top: 254px !important;
+      }
+
+    /* ================= BANNER SLIDER ENDS ======================= */
+
+    /* ================= ENJOY DIFFERENT AREA ====================== */
+
+    /* .enjoy-differ > .st-title{
+        font-size: 50px!important;
+      } */
+      
+      /* .enjoy-differ > .st-text{
+        font-size: 14px!important;
+      } */
+
+    /* ================= ENJOY DIFFERENT AREA ENDS ====================== */
+
+}
+
+
+@media only screen and (max-width: 768px){
+    
+    .container-inner, .grid, .row-grid-section{
+      width: 600px;
+    }
+
+     /* ================= BANNER SLIDER STARTS ======================= */
+    
+     /* h4.slider-title {
+        font-size: 40px !important;
+        line-height: 52px !important;
+    } */
+    .parallax_wrap {
+        /* top: 66px!important; */
+        display: none!important;
+    }
+
+    .gift_card{
+        display: block!important;
+    }
+
+    /* .btn-2 {
+        padding: 12px 10px !important;
+    }
+
+    .btn-1_spa_default {
+        padding: 9px 10px !important;
+    } */
+
+    .btn-1_parallax_wrap {
+        /* top: 222px !important; */
+        display: none!important;
+      }
+
+    /* ================= BANNER SLIDER ENDS ======================= */
+
+     /* ================= ENJOY DIFFERENT AREA STARTS ====================== */
+
+     /* .enjoy-differ > .st-title {
+        font-size: 38px !important;
+      } */
+
+ /* ================= ENJOY DIFFERENT AREA ENDS ====================== */
+
+}
+
+
+@media only screen and (max-width: 680px){
+    
+    .container-inner, .grid, .row-grid-section {
+        width: 420px;
+    }
+
+}
+
+
+@media only screen and (max-width: 576px){
+    /* .enjoy-differ > .st-title {
+        font-size: 24px !important;
+    } */
+    .bord.has-border::after{
+        border: 0px!important;
+    }
+    .st-title{
+        font-size: 30px!important;
+        text-align: center!important;
+    }
+
+    #carousel .owl-height {
+        height: 100%!important;
+      }
+
+    .st-text {
+        font-size: 14px!important;
+    }
+
+}
+
+
+@media only screen and (max-width: 360px){
+    /* .enjoy-differ > .st-title {
+        font-size: 20px !important;
+      }
+      .enjoy-differ > .st-text {
+        font-size: 12px !important;
+      } */
+}
+
+
+
+
+
